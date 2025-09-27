@@ -1,0 +1,93 @@
+
+# list of issues fixed with this release (previous release was 3.4.5)
+
+# commit             date                 issue      message
+
+  112f257510    2025-09-25T17:23:38+02:00    8367    bugfix_core: fixed error jackson, fix #8367
+  b78c977f5f    2025-09-24T16:16:49+02:00    8454    refactor_core: removed old jline, fix #8454
+  e619f21dc2    2025-09-15T14:42:51+02:00    8438    bugfix_core: fixed meta on sys template, fix #8438
+  3493a5da2d    2025-09-12T11:09:15+02:00    8410    bugfix_core: handle only active template, fix #8410
+  93d1ac5c87    2025-09-10T16:55:16+02:00    8410    bugfix_core: handle only active template, fix #8410
+  cca8e728b3    2025-09-01T17:51:51+02:00    8393    bugfix_sql: changed patch constraint, fix #8393
+  7353859267    2025-09-01T17:46:05+02:00    8256    feat_core: added results of templates, fix #8256
+  04f9af8599    2025-09-01T11:48:53+02:00    8189    feat_core: added possibility to import domains with multikeys, fix #8189
+  1c3b3d01cf    2025-08-28T15:12:24+02:00    8421    bugfix_core: fixed reference column recursion, fix #8421
+  0c450859d7    2025-08-12T12:12:40+02:00    8407    bugfix_core: check if cache is null, fix #8407
+  8a2c49740c    2025-07-17T17:59:48+02:00    8392    bugfix_core: encrypt data only when string or text, fix #8392
+  b04d38db0b    2025-07-07T16:16:52+02:00    8377    bugfix_core: handle special characters, fix #8377
+  4bb4729604    2025-06-26T16:42:26+02:00    8373    bugfix_core: fix some clustering issues, fix #8373
+  cf41255e3b    2025-06-20T17:03:55+02:00    8362    security_core: fixed security permission on user and role classes, fix #8362
+  770f7dab32    2025-05-22T14:32:03+02:00    8247    feat_core: added possibility to load plugins from external directory, fix #8247
+  7c6fe5a8b9    2025-04-30T11:16:28+02:00    8320    bugfix_core: added missing lib, fix #8320
+  530729dee9    2025-04-30T10:49:11+02:00    8323    feat_sql: updated ready2use and openmaint databases, fix #8323
+  9048cbf15b    2025-04-30T10:25:33+02:00    8327    bugfix_core: fixed tomcat version and removed zip from war, fix #8327
+  4f36504aeb    2025-04-28T18:33:51+02:00    8322    bugfix_core: fixed widget on closed process, fix #8322
+  848b39705a    2025-04-16T16:06:26+02:00    8313    bugfix_core: fixed encode filter ldap, fix #8313
+  09bdcf0579    2025-04-16T10:52:20+02:00    8314    bugfix_core: get only enabled languages, fix #8314
+  327f02fa91    2025-04-15T11:36:17+02:00    8291    bugfix_uiadm: modified value sent for inactivity users property to fix #8291
+  6e1cacd44b    2025-04-15T11:36:17+02:00    8291    bugfix_uiadm: modified value sent for inactivity users property to fix #8291
+  60bac73df7    2025-04-09T10:48:06+02:00    8295    improv_core: hidden dms postgres service, fix #8295
+  a26135ce67    2025-04-01T17:19:45+02:00    8292    bugfix_core: handle missing versionLabel, fix #8292
+  7fe0a32bc8    2025-03-20T14:40:40+01:00    8280    bugfix_core: fix report cli upload, fix #8280
+  f41544a1a8    2025-03-12T10:39:59+01:00    8273    bugfix_core: fixed autodelete config after 30 days of type auth, fix #8273
+  aa35c28988    2025-03-10T10:59:43+01:00    8269    improv_core: improved upgrade lib, fix #8269
+  43037f0b78    2025-03-10T10:41:14+01:00    8269    improv_core: improved upgrade lib, fix #8269
+  d2b6214cb1    2025-02-28T13:26:34+01:00    8254    bugfix_core: fixed reserved attrs, fix #8254
+  011c4f415a    2025-02-28T10:38:19+01:00    8250    feat_core: handle premium plugin, fix #8250
+  102dfcd7af    2025-02-27T16:37:03+01:00    8246    feat_core: added model diff schema, fix #8246
+  1af50f1da1    2025-02-26T18:03:28+01:00    8251    feat_core: added plugin cluster propagation, fix #8251
+  3be96cc890    2025-02-26T12:09:10+01:00    8249    feat_core: added range version, fix #8249
+  3bfd28a314    2025-02-26T10:57:10+01:00    8248    feat_core: add restart status. fix #8248
+  500e87038a    2025-02-21T14:44:32+01:00    8245    feat_core: added possibility to upgrade plugin, fix #8245
+  8bc198bd3d    2025-02-18T17:03:02+01:00    8241    bugfix_core: fixed print history on processes, fix #8241
+  6182613be1    2025-02-12T18:40:17+01:00    8061    security_core: update groovy lib, fix #8061
+  637e0f4fe6    2025-02-04T12:17:34+01:00    8074    feat_core: added redirect for keycloak logout, fix #8074
+  432b91efea    2025-02-04T10:37:14+01:00    8059    improve_sql: improved eventlog, fix #8059
+  d7e08e5747    2025-02-03T15:32:35+01:00    8225    bugfix_core: fixed locale postgres, fix #8225
+  7aa39f60e2    2025-01-24T15:12:43+01:00    8215    bugfix_core: added filter  on enums, fix #8215
+  c24d05b4e8    2025-01-20T10:16:16+01:00    8204    improv_core: added readtimeout cmis config, fix #8204
+  ddd34d9d18    2025-01-17T11:34:15+01:00    8207    improv_core: handle metadata attachment from api, fix #8207
+  8f2be4d7ae    2025-01-10T15:04:11+00:00    8177    Resolve "Alfresco DMS Implementation", fix #8177
+  f901f9a572    2025-01-10T16:03:14+01:00    8200    bugfix_core: fixed duplicate attribute, fix #8200
+  f1dee935a0    2025-01-09T17:44:40+01:00    8161    bugfix_uimgt: uses lookup array details for display if lookup base renderer returns empty description to fix #8161
+  f3d1553eaf    2025-01-09T17:26:31+01:00    8160    bugfix_uimgt: return raw value on columns renderer in inline relations grid if there is no custom renderer for original column to fix #8160
+  5fd571081e    2024-12-19T12:58:48+01:00    8193    feat_core: removed lib ext dir, fix #8193
+  338bd17f0f    2024-12-11T18:05:14+01:00    8184    bugfix_core: added mimetype docx, fix #8184
+  a5736c19ae    2024-12-11T16:37:37+00:00    8182    uimgt_bugfix: fix custom routes for process instance view in row to fix #8182
+  f1fb177c6b    2024-11-26T11:08:27+00:00    8134    Merge branch '8134-add-a-way-to-get-message-information-from-cmdb-etl-load-result' into 'stable/3.4.4', fix #8134
+  b59a057bd8    2024-11-26T11:08:27+00:00    8134    Resolve "Add a way to get message information from cmdb.etl().load() result", fix #8134
+  1f36f67477    2024-11-26T11:56:50+01:00    8163    bugfix_core: fix error on no layers in geoserver, fix #8163
+  5215032c53    2024-11-13T10:54:16+01:00    8151    perf_core: improved performance on geoserver layer ws, fix #8151
+  626017f53d    2024-11-11T10:10:19+00:00    8032    Merge branch '8032-filters-on-domain-not-working-2' into '3.4.5', fix #8032
+  01839eb01a    2024-11-11T10:10:19+00:00    8032    Resolve "Filters on domain not working", fix #8032
+  cc1c39bbc5    2024-11-08T15:55:50+01:00    8138    bugfix_core: fixed set preferences with multigroup, fix #8138
+  1279c890ad    2024-10-23T16:31:45+02:00    8128    feat_core: added possibility to resize image before upload on dms, fix #8128
+  525c5c0c50    2024-07-23T11:52:04+02:00    8055    feat_core: added recursive attribute search on reference template, fix #8055
+  f3bdf47fa7    2024-06-26T10:09:30+00:00    8037    Resolve "check / replace / remove jxpdl lib", fix #8037
+  e0b5b65dbc    2024-04-03T10:41:26+02:00    7965    security_core: created custom renderer for big fonts, fix #7965
+  c907c0d181    2024-04-02T14:02:52+02:00    7964    improv_core: moved websocket client from tyrus to tomcat, fix #7964
+  a897c57d39    2024-03-29T17:43:47+01:00    7964    improv_core: moved socket from tomcat to spring, fix #7964
+  f0bb77175a    2024-02-13T17:53:05+01:00    7934    upgrade_core: updated js compression version, fix #7934
+  605125e64d    2024-02-01T14:35:06+00:00    7426    refactor_core: template handling for notifications, fix #7426
+  50f23297ce    2024-01-29T10:52:49+01:00    7894    bugfix_uiadm: fix #7894 Admin module: Authentication > Login modules does not have scrollbar
+  20c60782b1    2023-12-19T14:57:43+01:00    7864    bugfix_uimgt: restored build of manifests resources to fix #7864
+  c08b8c7eb7    2023-12-18T15:23:25+01:00    7863    bugfix_core: fix dms check on test email, fix #7863
+  915927ac29    2023-12-18T15:04:32+01:00    7862    bugfix_core: fix test import/export domains, fix #7862
+  b94553fd09    2023-12-14T18:47:22+01:00    7857    test_core: updated tests, fix #7857
+  9f31a91255    2023-12-13T10:26:30+01:00    7857    test_core: updated tests, fix #7857
+  678e203f1c    2023-10-06T16:52:30+02:00    7753    bugfix_uiadm: fix #7753 Views - Unable to edit translation of description
+
+# list of issues fixed since 2025-08-26 (regardless of release)
+
+# commit             date                 issue      message
+
+  112f257510    2025-09-25T17:23:38+02:00    8367    bugfix_core: fixed error jackson, fix #8367
+  b78c977f5f    2025-09-24T16:16:49+02:00    8454    refactor_core: removed old jline, fix #8454
+  e619f21dc2    2025-09-15T14:42:51+02:00    8438    bugfix_core: fixed meta on sys template, fix #8438
+  3493a5da2d    2025-09-12T11:09:15+02:00    8410    bugfix_core: handle only active template, fix #8410
+  93d1ac5c87    2025-09-10T16:55:16+02:00    8410    bugfix_core: handle only active template, fix #8410
+  cca8e728b3    2025-09-01T17:51:51+02:00    8393    bugfix_sql: changed patch constraint, fix #8393
+  7353859267    2025-09-01T17:46:05+02:00    8256    feat_core: added results of templates, fix #8256
+  04f9af8599    2025-09-01T11:48:53+02:00    8189    feat_core: added possibility to import domains with multikeys, fix #8189
+  1c3b3d01cf    2025-08-28T15:12:24+02:00    8421    bugfix_core: fixed reference column recursion, fix #8421
+

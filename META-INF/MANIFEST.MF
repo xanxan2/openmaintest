@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: Maven WAR Plugin 3.4.0
+Build-Jdk-Spec: 17
+Implementation-Title: cmdbuild
+Implementation-Version: 4.1.0
+CMDBuild-Version: 4.1.0
+Implementation-Changeset: a34a3fe6fa36880f42e447fe58941a4dbed11122
+Main-Class: org.cmdbuild.webapp.cli.Main
+
